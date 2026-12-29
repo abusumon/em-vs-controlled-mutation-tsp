@@ -1,0 +1,13 @@
+,2opt,ins,rev,swap
+E1_benchmark,3,6,7,14
+E7_budget_2n,1,1,0,28
+E7_budget_7n,13,17,0,0
+E8_nn_start,9,4,17,0
+E10_clustered_10,10,11,0,9
+E10_clustered_sqrt,15,15,0,0
+E10_clustered_n30,12,18,0,0
+E10_clustered_n10,30,0,0,0
+E10_clustered_10_fileorder,19,11,0,0
+E12_ox_tournament,11,9,10,0
+E14_knn_partner_2n,21,9,0,0
+E14_knn_partner_2000,30,0,0,0
